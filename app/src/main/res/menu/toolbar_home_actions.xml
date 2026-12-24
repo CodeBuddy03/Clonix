@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_active_clones"
+        android:title="0 Clones Active"
+        app:actionLayout="@layout/action_clone_count"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_home_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/nav_settings"
+        app:showAsAction="always" />
+</menu>

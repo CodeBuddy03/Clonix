@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.CloneForge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_glass</item>
+        <item name="colorPrimary">@color/cf_primary</item>
+        <item name="colorOnPrimary">@color/cf_on_primary</item>
+        <item name="colorSecondary">@color/cf_primary</item>
+        <item name="colorOnSecondary">@color/cf_on_primary</item>
+        <item name="colorSecondaryContainer">@color/metal_button_fill</item>
+        <item name="colorOnSecondaryContainer">@color/metal_button_text</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

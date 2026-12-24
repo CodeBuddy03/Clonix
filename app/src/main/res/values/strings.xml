@@ -1,0 +1,169 @@
+<resources>
+    <string name="app_name">CloniX</string>
+
+    <!-- Main screen -->
+    <string name="app_title">CloniX</string>
+    <string name="app_subtitle">PRO  ·  Device ID</string>
+    <string name="header_clone_count">%1$d clones</string>
+    <string name="frequent_clones_title">Frequently cloned</string>
+    <string name="frequent_clones_hint">Tap to duplicate</string>
+    <string name="frequent_clones_empty">Your cloned apps will appear here</string>
+    <string name="frequent_clone_a11y">Create another clone of %1$s</string>
+    <string name="home_profiles_title">Separate app profiles</string>
+    <string name="home_profiles_hint">Data stays separate</string>
+    <string name="home_profiles_action">Manage</string>
+    <string name="device_identity_loading">Preparing device identity…</string>
+    <string name="device_identity_hint">Your CloniX ID</string>
+    <string name="device_identity_roll">New ID</string>
+    <string name="device_identity_icon">Device identity emblem</string>
+    <string name="hint_search">Search installed apps</string>
+    <string name="title_installed_apps">Installed apps</string>
+    <string name="switch_include_system">System</string>
+    <string name="empty_app_list">No matching apps found.</string>
+
+    <!-- Navigation -->
+    <string name="nav_apps">Apps</string>
+    <string name="nav_clones">Clones</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="tools_heading">Tools</string>
+    <string name="tools_subheading">Quick actions for managing app clones.</string>
+    <string name="tool_batch_title">Batch clone apps</string>
+    <string name="tool_batch_hint">Select several installed apps to clone in one run.</string>
+    <string name="tool_manage_title">Manage your clones</string>
+    <string name="tool_manage_hint">Launch, install, rename, or remove clone records.</string>
+    <string name="tool_cleanup_title">Clean temporary files</string>
+    <string name="tool_cleanup_hint">Remove staged APKs and build cache files.</string>
+    <string name="action_open">Open</string>
+    <string name="action_clean">Clean</string>
+
+    <!-- Clone bottom sheet -->
+    <string name="sheet_title_arg">Clone: %1$s</string>
+    <string name="sheet_hint_pattern">Choose clone name, icon appearance, and instance number options</string>
+    <string name="hint_label_prefix">Label prefix</string>
+    <string name="label_clone_count">Number of clones</string>
+    <string name="label_number_in_name">Add number to App Name</string>
+    <string name="label_number_in_name_hint">App name will be “Label #1”, “Label #2”</string>
+    <string name="label_number_in_icon">Add number to Icon Badge</string>
+    <string name="label_number_in_icon_hint">Draw #1, #2 badge pill on home screen icon</string>
+    <string name="label_hue_shift">Hue-shift icon colors</string>
+    <string name="label_hue_shift_hint">Tint each clone icon with a distinct color</string>
+    <string name="label_root_install">Silent Root Install</string>
+    <string name="label_root_install_hint">Install silently via su without confirmation popups</string>
+    <string name="button_start_clones">Start Cloning</string>
+    <string name="button_install_apk">Install APK</string>
+
+    <!-- Clones Tab -->
+    <string name="title_your_clones">Your clones</string>
+    <string name="clones_empty_title">No Clones Created Yet</string>
+    <string name="clones_empty_subtitle">Pick any installed app from the Apps tab to forge an independent clone with its own icon and storage.</string>
+    <string name="btn_go_to_apps">Browse Apps</string>
+    <string name="button_open">Launch</string>
+    <string name="button_uninstall">Uninstall</string>
+    <string name="button_rename">Rename</string>
+    <string name="uninstall_title">Uninstall clone</string>
+    <string name="uninstall_message_arg">Remove %1$s from this device?</string>
+    <string name="uninstall">Uninstall</string>
+
+    <!-- Settings Tab -->
+    <string name="title_settings">Settings</string>
+    <string name="pref_category_appearance">Appearance &amp; Theme</string>
+    <string name="pref_theme">Theme Mode</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="theme_dark">Dark Theme</string>
+
+    <string name="pref_category_cloning">Cloning &amp; Icons</string>
+    <string name="pref_auto_hue">Auto-Hue Shift</string>
+    <string name="pref_auto_hue_desc">Rotate icon colors for each clone instance</string>
+    <string name="pref_badge_icons_setting">Clone Number Badging</string>
+    <string name="pref_badge_icons_desc">Overlay #1, #2 badge on launcher home screen icons</string>
+
+    <string name="pref_category_identity">Clone Identity &amp; Network</string>
+    <string name="pref_proxy">Network Proxy</string>
+    <string name="pref_proxy_desc">Route new clones through an HTTP proxy</string>
+    <string name="proxy_off_summary">Off (new clones connect directly)</string>
+    <string name="pref_android_id">Android ID</string>
+    <string name="pref_android_id_desc">Device ID each new clone reports</string>
+    <string name="android_id_per_clone">Different for each clone</string>
+
+    <string name="pref_category_install">Installation Engine</string>
+    <string name="pref_shizuku_install_setting">Silent Shizuku / ADB Install</string>
+    <string name="pref_shizuku_install_desc">Direct silent background installation using Shizuku privileged shell (uid 2000)</string>
+    <string name="shizuku_status_authorized">Shizuku active (ADB shell granted)</string>
+    <string name="shizuku_status_permission_needed">Shizuku service running (tap to authorize)</string>
+    <string name="shizuku_status_not_running">Shizuku not running or not installed</string>
+    <string name="pref_root_install_setting">Silent Root Install</string>
+    <string name="pref_root_install_desc">Direct silent background installation using Magisk / APatch root access</string>
+    <string name="root_status_granted">Root access active (su uid=0)</string>
+    <string name="root_status_not_granted">Root not available (Non-root)</string>
+    <string name="pref_device_owner_title">Silent install (Device Owner)</string>
+    <string name="pref_device_owner_active">Device Owner active: clones install with no tap</string>
+    <string name="pref_device_owner_inactive">Device Owner not set (tap for setup)</string>
+    <string name="label_owner_install">Silent Install (Device Owner)</string>
+    <string name="label_owner_install_hint">Install silently with Device Owner (no root or Shizuku needed)</string>
+    <string name="label_standard_install">Confirm in Android installer</string>
+    <string name="label_standard_install_hint">CloniX builds the clone, then waits for Android to finish installation.</string>
+    <string name="device_owner_dialog_title">Silent install with Device Owner</string>
+    <string name="device_owner_dialog_active">CloniX is the Device Owner. New clones install without a tap, even when root and Shizuku are off.</string>
+    <string name="device_owner_dialog_inactive">When CloniX is the Device Owner, big batches install without a tap per clone. Turn it on once from a computer with ADB:\n\n%1$s\n\nThe phone must have no accounts and no extra users for this command. To turn it off, run:\n\n%2$s\n\nWithout Device Owner, CloniX uses root, Shizuku, or the normal install prompt.</string>
+    <string name="device_owner_copy">Copy command</string>
+    <string name="device_owner_copied">ADB command copied</string>
+    <string name="device_admin_desc">CloniX uses Device Owner only to install clones without a tap.</string>
+    <string name="shizuku_open_app_hint">Open Shizuku to start its service</string>
+    <string name="label_silent_unavailable">Silent Install (Unavailable)</string>
+    <string name="label_silent_unavailable_hint">Needs root, Shizuku, or Device Owner (see Settings). Installs will ask one by one.</string>
+    <string name="notif_install_not_confirmed">Install was not confirmed in time. Batch stopped.</string>
+
+    <string name="pref_category_storage">Storage &amp; Cache</string>
+    <string name="pref_clear_cache">Clean Cache &amp; Staging</string>
+    <string name="pref_clear_cache_desc">Delete temporary APK builds and cached data</string>
+    <string name="toast_cache_cleared">Cleared %1$s of temporary staging files</string>
+
+    <string name="pref_category_about">About CloniX</string>
+    <string name="about_version">CloniX v%1$s Pro</string>
+    <string name="about_desc">Advanced Android application cloner with unlimited instances, component remapping, launcher icon badge customization, and sandbox runtime isolation.</string>
+
+    <!-- Permissions and dialogs -->
+    <string name="install_permission_rationale">CloniX needs the “install unknown apps” permission before it can install a cloned APK.</string>
+    <string name="toast_open_settings_failed">Could not open the permission page — enable it from system settings.</string>
+    <string name="toast_clone_not_installed">This clone is not installed (it was removed?)</string>
+    <plurals name="toast_clones_started">
+        <item quantity="one">Forging 1 clone of %2$s…</item>
+        <item quantity="other">Forging %1$d clones of %2$s…</item>
+    </plurals>
+
+    <!-- Notification channels -->
+    <string name="notif_channel_clone_jobs">Clone jobs</string>
+    <string name="notif_channel_clone_jobs_desc">Live progress while clones are being built and installed.</string>
+    <string name="notif_channel_install_jobs">Install results</string>
+    <string name="notif_channel_install_jobs_desc">Final result of every clone install.</string>
+
+    <!-- Service + receiver notifications -->
+    <string name="notif_clone_running_title">Cloning in progress</string>
+    <string name="notif_preparing">Preparing clone…</string>
+    <string name="notif_clone_progress_arg">Clone %1$d of %2$d · %3$s</string>
+    <string name="notif_clone_installed_title">Clone installed: %1$s</string>
+    <string name="notif_clone_failed_title">Clone failed: %1$s</string>
+    <string name="notif_confirm_title">Confirmation needed: %1$s</string>
+    <string name="notif_confirm_text">Tap to approve the install from Android (or use the dialog just opened).</string>
+    <string name="notif_install_success_title">Clone installed: %1$s</string>
+    <string name="notif_install_success_text">The clone has been installed successfully. Launch it from the launcher or the Clones list.</string>
+    <string name="notif_install_failed_title">Clone install failed: %1$s</string>
+    <string name="notif_install_failed_generic">CloniX could not complete the install.</string>
+
+    <!-- Clone steps surfaced in the notification/bus -->
+    <string name="clone_step_starting">Starting…</string>
+
+    <!-- Batch selection and actions -->
+    <string name="action_select">Select</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_deselect_all">Deselect All</string>
+    <string name="action_close_selection">Close</string>
+    <string name="selected_count_format">%1$d selected</string>
+    <string name="sheet_batch_clone_title">Batch Clone %1$d Apps</string>
+    <string name="confirm_batch_uninstall_title">Batch Uninstall Clones</string>
+    <string name="confirm_batch_uninstall_msg">Uninstall %1$d selected clones from your device?</string>
+    <string name="confirm_batch_remove_title">Remove Selected Clones</string>
+    <string name="confirm_batch_remove_msg">Remove %1$d selected clones from your list and delete any cached APK files?</string>
+</resources>

@@ -1,0 +1,40 @@
+<resources>
+    <style name="Theme.CloneForge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_glass</item>
+        <item name="colorPrimary">@color/cf_primary</item>
+        <item name="colorOnPrimary">@color/cf_on_primary</item>
+        <item name="colorSecondary">@color/cf_primary</item>
+        <item name="colorOnSecondary">@color/cf_on_primary</item>
+        <item name="colorSecondaryContainer">@color/metal_button_fill</item>
+        <item name="colorOnSecondaryContainer">@color/metal_button_text</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Frosted 3D glass card used across the app -->
+    <style name="Widget.CloneForge.GlassCard" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/glass_card</item>
+        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">8dp</item>
+    </style>
+
+    <style name="Widget.CloneForge.MetalButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/metal_button_fill</item>
+        <item name="strokeColor">@color/metal_button_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:elevation">5dp</item>
+        <item name="android:textColor">@color/metal_button_text</item>
+    </style>
+
+    <style name="Widget.CloneForge.MetalOutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/metal_button_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/metal_button_text</item>
+        <item name="android:elevation">3dp</item>
+    </style>
+</resources>

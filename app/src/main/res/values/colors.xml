@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CloneForge brand accents -->
+    <color name="cf_primary">#087CE5</color>
+    <color name="cf_on_primary">#FFFFFF</color>
+    <color name="metal_button_fill">#0B66B2</color>
+    <color name="metal_button_stroke">#31B8FF</color>
+    <color name="metal_button_text">#FFFFFF</color>
+
+    <!-- 3D glass backdrop (light) -->
+    <color name="glass_bg_top">#F8FAFC</color>
+    <color name="glass_bg_mid">#F8FAFC</color>
+    <color name="glass_bg_bottom">#F8FAFC</color>
+    <color name="glass_card">#F2FFFFFF</color>
+    <color name="glass_stroke">#AA1788D1</color>
+    <color name="glass_glow_a">#558B5CF6</color>
+    <color name="glass_glow_b">#5506B6D4</color>
+    <color name="glass_glow_c">#55EC4899</color>
+</resources>

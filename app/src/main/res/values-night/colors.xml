@@ -1,0 +1,16 @@
+<resources>
+    <!-- Dark metallic palette from the CloniX Pro visual direction. -->
+    <color name="cf_primary">#35CFFF</color>
+    <color name="cf_on_primary">#00111A</color>
+    <color name="metal_button_fill">#103A59</color>
+    <color name="metal_button_stroke">#35CFFF</color>
+    <color name="metal_button_text">#F5FCFF</color>
+    <color name="glass_bg_top">#000000</color>
+    <color name="glass_bg_mid">#000000</color>
+    <color name="glass_bg_bottom">#000000</color>
+    <color name="glass_card">#F20B1B2B</color>
+    <color name="glass_stroke">#9044D5FF</color>
+    <color name="glass_glow_a">#557C8792</color>
+    <color name="glass_glow_b">#3B71808C</color>
+    <color name="glass_glow_c">#35FFFFFF</color>
+</resources>
